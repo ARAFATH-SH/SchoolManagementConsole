@@ -1,0 +1,14 @@
+E:\SchoolManagementSystem\SchoolManagement\bin\Debug\net10.0\SchoolManagement.exe
+E:\SchoolManagementSystem\SchoolManagement\bin\Debug\net10.0\SchoolManagement.deps.json
+E:\SchoolManagementSystem\SchoolManagement\bin\Debug\net10.0\SchoolManagement.runtimeconfig.json
+E:\SchoolManagementSystem\SchoolManagement\bin\Debug\net10.0\SchoolManagement.dll
+E:\SchoolManagementSystem\SchoolManagement\bin\Debug\net10.0\SchoolManagement.pdb
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.AssemblyInfoInputs.cache
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.AssemblyInfo.cs
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.csproj.CoreCompileInputs.cache
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.dll
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\refint\SchoolManagement.dll
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.pdb
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\SchoolManagement.genruntimeconfig.cache
+E:\SchoolManagementSystem\SchoolManagement\obj\Debug\net10.0\ref\SchoolManagement.dll
